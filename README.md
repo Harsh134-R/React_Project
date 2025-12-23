@@ -14,7 +14,11 @@ Built with **React + React Query + Axios**.
 
 ---
 
+<<<<<<< HEAD
 changes by author
+=======
+Some changes are made here
+>>>>>>> d8507da (Fix issue Improve readme file)
 
 
 
